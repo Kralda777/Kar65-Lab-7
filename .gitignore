@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.tmp/
+coverage/
+.angular/
+npm-debug.log*
+yarn.lock
+package-lock.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
